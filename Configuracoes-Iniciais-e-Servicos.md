@@ -91,6 +91,9 @@ Reinicie o serviço, para isso utilize `/etc/init.d/ssh restart`. Depois verifiq
 
 Pronto, está tudo certo e o serviço está funcionando corretamente. Vamos para a próxima etapa.
 
+***
+[Página anterior <](https://github.com/rodrigocastrro/Ubuntu-server/wiki)
+
 
 
 
