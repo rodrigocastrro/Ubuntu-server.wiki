@@ -8,14 +8,16 @@ O Ubuntu Server é uma variante do sistema operacional Ubuntu direcionada especi
 Um dos principais pontos fortes do Ubuntu Server é sua visão de código aberto. Todo o sistema é construído a partir de software livre, permitindo que os usuários o personalizem e o modifiquem conforme suas necessidades. Além disso, a distribuição é atualizada frequentemente com patches de segurança e atualizações de software, garantindo a segurança e estabilidade do sistema.
 
 ***
-Download do arquivo `.iso`
+## Download do arquivo `.iso`
 
 Acesse o [site oficial](https://ubuntu.com/download/server) do Ubuntu Server e faça o download do arquivo `.iso` em seu computador.
+
 ![2](https://user-images.githubusercontent.com/95051352/235366098-cd8f7c35-2f34-4d2e-92fd-c383bd7a161b.png)
 
 ***
 ## Criando Uma Máquina Virtual
 O primeiro passo é criar e configurar nossa máquina  virtual no VirtualBox
+
 ![2](https://user-images.githubusercontent.com/95051352/235366248-1488d050-2ea5-4293-bb5a-6fae451bf5e3.png)
 
 Clique em novo para criar sua máquina 
