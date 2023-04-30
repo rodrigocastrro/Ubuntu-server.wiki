@@ -1,4 +1,4 @@
-# Servidor Ubuntu (**TUTORIAL**) 
+# Servidor Ubuntu (**Tutorial**) 
 ![Segurança cibernética ganhou destaque durante a Intersec 2023 _ Security Business](https://user-images.githubusercontent.com/95051352/235364629-f038c6ff-3d6d-41dd-8316-b3c1972e5162.jpeg)
 
 
@@ -17,4 +17,7 @@ Durante este guia, utilizarei a máquina virtual [VirtualBox](https://www.virtua
 * Disco Rígido: HD 1TB + 480GB SSD;
 
 ***
+
+[Próxima página > ](https://github.com/rodrigocastrro/Ubuntu-server/wiki/Configuracoes-Iniciais-e-Servicos)
+
 
