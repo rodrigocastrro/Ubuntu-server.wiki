@@ -18,6 +18,6 @@ Durante este guia, utilizarei a máquina virtual [VirtualBox](https://www.virtua
 
 ***
 
-[Próxima página > ](https://github.com/rodrigocastrro/Ubuntu-server/wiki/Configuracoes-Iniciais-e-Servicos)
+[Próxima página > ](https://github.com/rodrigocastrro/Ubuntu-server/wiki/1.-Instalacao-do-Servidor)
 
 
