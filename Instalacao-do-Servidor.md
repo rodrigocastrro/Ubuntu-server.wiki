@@ -122,12 +122,13 @@ Nesta etapa, o instalador exibe uma lista de pacotes populares do Ubuntu e pergu
 *** 
 ![20](https://user-images.githubusercontent.com/95051352/235367042-fa4d9086-ade2-4a51-b8f3-1a77e02bd017.PNG)
 
-Nesse momento a intalação está em andamento, aguarde...
+Nesse momento a instalação está em andamento, aguarde...
 
 ***
 ![21](https://user-images.githubusercontent.com/95051352/235367315-957e0778-ae78-4b49-a768-5febbc43eb29.PNG)
 
 Instalação concluída!
+> Como eu estou conectado à internet, atualizações estão sendo feitas automaticamente, clique em "Cancel update and reboot" para cancelá-las e reiniciar o servidor.
 
 
 
