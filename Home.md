@@ -15,6 +15,7 @@ Durante este guia, utilizarei a máquina [VirtualBox](https://www.virtualbox.org
 * Ram instalada: 16,0 GB;
 * Sistema Operacional: Windows 10 Pro;
 * Disco Rígido: HD 1TB + 480GB SSD;
+* Placa de vídeo: Radeon RX570 8GB
 
 ***
 
